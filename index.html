@@ -46,8 +46,7 @@
   <link rel="stylesheet" href="styles.css" />
   <script>
     (function () {
-      var t = localStorage.getItem("theme");
-      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      var t = sessionStorage.getItem("theme") || "light";
       document.documentElement.setAttribute("data-theme", t);
       document.documentElement.classList.add("js");
       setTimeout(function () { document.querySelectorAll(".reveal").forEach(function (e) { e.classList.add("visible"); }); }, 4000);
@@ -700,6 +699,6 @@
   </footer>
 
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
