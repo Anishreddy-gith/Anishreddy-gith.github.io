@@ -349,3 +349,19 @@ svg.fill { fill: currentColor; stroke: none; }
 
 .all-projects { text-align: center; margin-top: 2rem; }
 .project-links { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+
+/* About: What I bring */
+.bring-title { font-size: .78rem; font: 600 .78rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--accent); margin: 2rem 0 1rem; }
+.bring { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.bring-item { display: flex; gap: .9rem; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.2rem; box-shadow: var(--shadow); transition: border-color .2s, transform .2s; }
+.bring-item:hover { border-color: var(--accent-line); transform: translateY(-2px); }
+.bring-icon { flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
+.bring-icon svg { width: 20px; height: 20px; }
+.bring-item h4 { font-size: .98rem; margin-bottom: .2rem; }
+.bring-item p { color: var(--text-2); font-size: .9rem; line-height: 1.55; margin: 0 !important; }
+.now-strip { display: flex; align-items: center; gap: 1rem; margin-top: 1.2rem; padding: .9rem 1.2rem; border-radius: var(--radius); background: var(--accent-soft); border: 1px solid var(--accent-line); }
+.now-label { flex-shrink: 0; font: 600 .72rem var(--mono); text-transform: uppercase; letter-spacing: .1em; color: #fff; background: var(--accent); padding: .3rem .6rem; border-radius: 6px; }
+[data-theme="dark"] .now-label { color: #06101f; }
+.now-strip p { margin: 0 !important; font-size: .93rem; color: var(--text-2); }
+.glance-photo { background: linear-gradient(180deg, var(--bg-alt), var(--surface)); }
+@media (max-width: 560px) { .bring { grid-template-columns: 1fr; } .now-strip { flex-direction: column; align-items: flex-start; } }
