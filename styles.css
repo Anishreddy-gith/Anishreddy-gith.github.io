@@ -340,3 +340,5 @@ svg.fill { fill: currentColor; stroke: none; }
 .portrait img { object-position: center 20%; }
 .glance-photo { display: block; width: calc(100% + 3.2rem); margin: -1.6rem -1.6rem 1.2rem; height: 220px; object-fit: cover; object-position: center 25%; border-radius: var(--radius) var(--radius) 0 0; background: #f4f5f7; }
 .glance { overflow: hidden; }
+
+.tl-badge { vertical-align: middle; margin-left: .4rem; font-size: .68rem; }
