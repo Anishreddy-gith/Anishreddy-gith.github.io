@@ -146,7 +146,7 @@
       <div class="container">
         <dl class="metrics" aria-label="Impact in numbers">
           <div><dt><span class="count" data-to="70">70</span>%</dt><dd>less manual literature-review time with a 7-agent RAG pipeline</dd></div>
-          <div><dt><span class="count" data-to="40">40</span>%</dt><dd>lower estimated false-positive alert load in anomaly detection</dd></div>
+          <div><dt><span class="count" data-to="40">40</span>%</dt><dd>lower estimated false-positive alert load in insider-threat detection</dd></div>
           <div><dt><span class="count" data-to="200">200</span>+</dt><dd>members led as Chair of the IEEE Student Branch</dd></div>
           <div><dt><span class="count" data-to="734">734</span>K</dt><dd>EEG windows audited in my IEEE-accepted seizure study</dd></div>
         </dl>
@@ -301,6 +301,34 @@
           </div>
         </article>
 
+        <article class="project reveal" data-cat="ai research">
+          <div class="project-head">
+            <span class="badge badge-ok">Current work</span>
+            <span class="muted mono">Ongoing</span>
+          </div>
+          <h3>Improving Context Utilization in Large Language Models, Reducing Hallucinations, and Enhancing Generative AI Usability</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>LLMs often fail to use the context they're given, and confidently generate unsupported content. That makes generative AI hard to rely on in real work.</dd></div>
+            <div><dt>Focus</dt><dd>Making models use their context more effectively, reducing hallucinations, and making generative AI tools more usable for the people who depend on them.</dd></div>
+            <div><dt>Status</dt><dd>Ongoing. It builds on my earlier work on grounding LLM output, from ontology-constrained extraction (NanoDrugOnto) to source-validated multi-agent RAG.</dd></div>
+          </dl>
+          <div class="tags"><span>LLMs</span><span>Context utilization</span><span>Hallucination mitigation</span><span>GenAI usability</span></div>
+        </article>
+
+        <article class="project reveal" data-cat="ai research">
+          <div class="project-head">
+            <span class="badge">Multi-agent systems</span>
+            <span class="muted mono">Dec 2026 · Mahindra University</span>
+          </div>
+          <h3>SANDIA: Safe Active Negotiated Diagnosis for Interacting Agents</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Diagnose a hidden power-feeder fault when every agent sees only part of the system, two faults look identical, and each probing action spends one shared, finite safety margin.</dd></div>
+            <div><dt>Built</dt><dd>An exact multi-agent testbed with a safety referee that checks every joint action, VCG-style margin allocation (static and online), a look-ahead planner, learned compact communication codes, and tests of strategic suppression attacks and defences.</dd></div>
+            <div><dt>Result</dt><dd>Learned codes matched raw-text decisions with <strong>94.6% fewer bits</strong>. Coordination gain grew with team size (up to 2.29 at 12 agents). <strong>52/52</strong> automated validation tests pass, and the limitations are reported openly.</dd></div>
+          </dl>
+          <div class="tags"><span>Multi-agent AI</span><span>Mechanism design (VCG)</span><span>Safety constraints</span><span>Power systems</span><span>Python</span></div>
+        </article>
+
         <article class="project reveal" data-cat="ai">
           <div class="project-head">
             <span class="badge">Agentic AI</span>
@@ -315,30 +343,16 @@
           <div class="tags"><span>Python</span><span>LangChain</span><span>FAISS</span><span>RAG</span></div>
         </article>
 
-        <article class="project reveal" data-cat="ai eng">
-          <div class="project-head">
-            <span class="badge">Real-time ML</span>
-            <span class="muted mono">Jan 2026 – Present</span>
-          </div>
-          <h3>Real-Time Anomaly Detection &amp; KPI Analytics Dashboard</h3>
-          <dl class="case">
-            <div><dt>Problem</dt><dd>Monitoring teams drown in noisy alerts from streaming KPIs.</dd></div>
-            <div><dt>Built</dt><dd>A GNN + LSTM detector behind a FastAPI + Kafka streaming dashboard, with a custom risk-scoring layer.</dd></div>
-            <div><dt>Result</dt><dd>Reduced estimated false-positive alert load by <strong>40%</strong>.</dd></div>
-          </dl>
-          <div class="tags"><span>FastAPI</span><span>Kafka</span><span>PyTorch</span><span>GNN</span><span>LSTM</span></div>
-        </article>
-
         <article class="project reveal" data-cat="ai eng security">
           <div class="project-head">
             <span class="badge">Cybersecurity · XAI</span>
-            <span class="muted mono">2026</span>
+            <span class="muted mono">Jan 2026 – Present</span>
           </div>
           <h3>AI-Powered Insider Threat Detection System (ITDS)</h3>
           <dl class="case">
             <div><dt>Problem</dt><dd>Insider threats hide inside normal employee activity, and black-box alerts are hard for analysts to act on.</dd></div>
             <div><dt>Built</dt><dd>A microservices platform with a FastAPI gateway (JWT, RBAC, audit logging) and a Kafka event backbone. A Bi-LSTM autoencoder and a GraphSAGE GNN feed an ensemble risk scorer, and SHAP explains every alert.</dd></div>
-            <div><dt>Result</dt><dd>Explainable, risk-scored alerts in a SOC dashboard, with differential privacy and federated learning (Flower) so raw data never leaves an organisation.</dd></div>
+            <div><dt>Result</dt><dd>A real-time KPI and alert dashboard whose risk scoring cut estimated false-positive alert load by <strong>40%</strong>, with differential privacy and federated learning (Flower) so raw data never leaves an organisation.</dd></div>
           </dl>
           <div class="tags"><span>PyTorch</span><span>GraphSAGE</span><span>Kafka</span><span>FastAPI</span><span>React</span><span>Docker / K8s</span></div>
           <div class="project-links">
