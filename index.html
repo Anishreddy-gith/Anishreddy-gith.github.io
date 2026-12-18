@@ -1,454 +1,555 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Boppidi Anish Reddy | AI/ML Engineer &amp; Researcher</title>
-  <meta name="description" content="Portfolio of Boppidi Anish Reddy: B.Tech CSE at Mahindra University, AI/ML researcher, IEEE author, and Chair of the IEEE Student Branch." />
-  <meta property="og:title" content="Boppidi Anish Reddy | AI/ML Engineer & Researcher" />
-  <meta property="og:description" content="AI research, agentic systems, and data engineering. IEEE author, Lam Research Challenge Round 3 finalist." />
+  <title>Boppidi Anish Reddy | Automation Engineer · Agentic AI · AI/ML Research</title>
+  <meta name="description" content="Boppidi Anish Reddy: Computer Science student at Mahindra University (graduating 2027). Builds agentic AI systems, automation platforms and explainable ML. IEEE author, IEEE Student Branch Chair, Lam Research Challenge 3.0 Round 3 finalist." />
+  <meta name="author" content="Boppidi Anish Reddy" />
+  <meta name="theme-color" content="#0b1324" />
+  <link rel="canonical" href="https://anishreddy-gith.github.io/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://anishreddy-gith.github.io/" />
+  <meta property="og:title" content="Boppidi Anish Reddy | Automation Engineer · Agentic AI · AI/ML" />
+  <meta property="og:description" content="Agentic AI, automation and explainable ML. IEEE author, IEEE Student Branch Chair, Lam Research Challenge 3.0 Round 3 finalist." />
+  <meta property="og:image" content="https://anishreddy-gith.github.io/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://anishreddy-gith.github.io/assets/og-image.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Boppidi Anish Reddy",
+    "alternateName": "Anish Reddy Boppidi",
+    "url": "https://anishreddy-gith.github.io/",
+    "email": "mailto:anishreddyboppidi@gmail.com",
+    "jobTitle": "Automation Engineer | Agentic AI Systems | AI/ML",
+    "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressRegion": "Telangana", "addressCountry": "IN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Mahindra University – École Centrale School of Engineering" },
+    "memberOf": { "@type": "Organization", "name": "IEEE" },
+    "award": ["Best Project Award (AI/ML Domain), IEEE EMBS Pune Chapter National Internship Program 2026", "Round 3, Lam Research Challenge 3.0"],
+    "knowsAbout": ["Agentic AI", "Retrieval-Augmented Generation", "Explainable AI", "Workflow Automation", "Data Engineering", "EEG Seizure Prediction", "Knowledge Graphs"],
+    "sameAs": ["https://www.linkedin.com/in/anish-reddy-boppidi-55b04827b/", "https://github.com/Anishreddy-gith"]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236366f1'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
 
   <header class="nav" id="top">
     <div class="container nav-inner">
-      <a href="#top" class="logo">Anish<span>.</span></a>
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">AR</span>
+        <span class="brand-name">Anish Reddy</span>
+      </a>
       <nav aria-label="Primary">
-        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#ieee">IEEE</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact" class="btn btn-sm">Contact</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a href="assets/Boppidi_Anish_Reddy_Resume.pdf" class="btn btn-sm hide-sm" target="_blank" rel="noopener">Résumé</a>
+        <button class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- HERO -->
-    <section class="hero container">
-      <div class="hero-text reveal">
-        <p class="eyebrow">Hi, I'm</p>
-        <h1>Boppidi Anish Reddy</h1>
-        <h2 class="typed" aria-live="polite"><span id="typed-text">Automation Engineer</span><span class="cursor">|</span></h2>
-        <p class="lead">
-          Computer Science undergraduate at Mahindra University building explainable AI, agentic LLM systems,
-          and real-time data platforms. IEEE author, Chair of the IEEE Student Branch, and a
-          <strong>Round 3 finalist in the Lam Research Challenge 3.0</strong>.
-        </p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn">View my work</a>
-          <a href="assets/Boppidi_Anish_Reddy_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download resume</a>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="dot"></span> Open to internships &amp; graduate roles · Available 2027</p>
+          <h1>Boppidi Anish Reddy</h1>
+          <p class="role">Automation Engineer · Agentic AI Systems · AI/ML Research</p>
+          <p class="lead">
+            I build reliable AI and automation systems, from multi-agent LLM pipelines to production workflow software,
+            and I research why models fail, so the systems I ship can be trusted.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">See my work</a>
+            <a href="assets/Boppidi_Anish_Reddy_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+              Download résumé
+            </a>
+          </div>
+          <ul class="hero-meta">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Hyderabad, India</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>B.Tech CSE, Mahindra University '27</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>IEEE author</li>
+          </ul>
         </div>
-        <div class="socials">
-          <a href="https://www.linkedin.com/in/anish-reddy-boppidi-55b04827b/" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+
+        <aside class="hero-panel" aria-label="Highlights">
+          <div class="portrait">
+            <!-- To use a photo: save it as assets/headshot.jpg and replace this div's content with <img src="assets/headshot.jpg" alt="Boppidi Anish Reddy"> -->
+            <span>AR</span>
+          </div>
+          <a class="callout" href="https://github.com/tejasnat/LAM-FiniteElementGang" target="_blank" rel="noopener">
+            <span class="callout-tag">Latest</span>
+            <strong>Selected for Round 3, Lam Research Challenge 3.0</strong>
+            <span class="callout-sub">Team Finite Element Gang · View project →</span>
           </a>
-          <a href="https://github.com/Anishreddy-gith" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-          </a>
-          <a href="mailto:anishreddyboppidi@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg>
-          </a>
-        </div>
+          <div class="panel-links">
+            <a href="https://www.linkedin.com/in/anish-reddy-boppidi-55b04827b/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/Anishreddy-gith" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              GitHub
+            </a>
+            <a href="mailto:anishreddyboppidi@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="m4 7 8 6 8-6"/></svg>
+              Email
+            </a>
+          </div>
+        </aside>
       </div>
-      <div class="hero-card reveal">
-        <div class="avatar">AR</div>
-        <ul class="quick-facts">
-          <li><span class="qf-num">2</span><span>IEEE-format research papers</span></li>
-          <li><span class="qf-num">200+</span><span>members led as IEEE Branch Chair</span></li>
-          <li><span class="qf-num">R3</span><span>Lam Research Challenge 3.0</span></li>
-          <li><span class="qf-num">🏆</span><span>Best Project Award, IEEE EMBS Pune</span></li>
-        </ul>
+
+      <div class="container">
+        <dl class="metrics" aria-label="Impact in numbers">
+          <div><dt><span class="count" data-to="70">70</span>%</dt><dd>less manual literature-review time with a 7-agent RAG pipeline</dd></div>
+          <div><dt><span class="count" data-to="40">40</span>%</dt><dd>lower estimated false-positive alert load in anomaly detection</dd></div>
+          <div><dt><span class="count" data-to="200">200</span>+</dt><dd>members led as Chair of the IEEE Student Branch</dd></div>
+          <div><dt><span class="count" data-to="734">734</span>K</dt><dd>EEG windows audited in my IEEE-accepted seizure study</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- HIGHLIGHT BANNER -->
-    <section class="container">
-      <a class="highlight reveal" href="https://github.com/tejasnat/LAM-FiniteElementGang" target="_blank" rel="noopener">
-        <span class="pill pill-hot">New</span>
-        <span><strong>Selected for Round 3</strong> of the Lam Research Challenge 3.0 with team <em>Finite Element Gang</em></span>
-        <span class="arrow">→</span>
-      </a>
+    <!-- TRUST BAR -->
+    <section class="trust container" aria-label="Organizations">
+      <p>Worked, researched and competed with</p>
+      <ul>
+        <li>IEEE EMBS Pune</li>
+        <li>Lam Research Challenge</li>
+        <li>Cisco Networking Academy</li>
+        <li>The Art of Living</li>
+        <li>Mahindra University</li>
+        <li>Institute of Risk Management</li>
+      </ul>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="section container">
-      <h2 class="section-title reveal"><span>01.</span> About me</h2>
+      <header class="section-head reveal">
+        <p class="kicker">About</p>
+        <h2>Engineer by training, researcher by habit</h2>
+      </header>
       <div class="about-grid">
-        <div class="reveal">
+        <div class="prose reveal">
           <p>
-            I'm a third-year B.Tech Computer Science &amp; Engineering student at the
-            <strong>Mahindra University – École Centrale School of Engineering</strong> in Hyderabad.
-            I enjoy problems where machine learning meets real-world constraints: noisy clinical signals,
-            unreliable LLM outputs, and data pipelines that have to keep running in production.
+            I'm a third-year Computer Science &amp; Engineering student at the <strong>Mahindra University – École Centrale
+            School of Engineering</strong>. I like problems where intelligent systems meet real constraints: noisy clinical
+            signals, LLM outputs that can't be taken on faith, and business workflows that have to keep running.
           </p>
           <p>
-            My research focuses on <strong>trustworthy and interpretable AI</strong>. I've studied why seizure-prediction
-            models fail on patient-wise EEG splits, and built ontology-constrained LLM pipelines that turn biomedical
-            literature into reliable knowledge graphs. On the engineering side, I build multi-agent RAG systems,
-            streaming anomaly detection with Kafka and FastAPI, and automation platforms that real teams use.
+            In industry I've shipped a production <strong>Employee Lifecycle Management System</strong> used across teams
+            in India. In research I've built explainable AI for clinical time-series (winning a national
+            <strong>Best Project Award</strong>), and written an <strong>IEEE-accepted paper</strong> on why seizure-prediction
+            models fail under honest, patient-wise evaluation.
           </p>
           <p>
-            I'm also deeply interested in cybersecurity and risk management, and hold an IRM Level 1 qualification in
-            Enterprise Risk Management. Outside the lab, I chair the IEEE Student Branch &amp; Computer Society Chapter, and previously led Qubit MU,
-            the university's quantum computing club.
+            I'm also drawn to <strong>cybersecurity and risk management</strong>, and I hold the IRM Level 1 qualification
+            in Enterprise Risk Management. That mix of AI engineering, governance and leadership is what I bring to a team.
           </p>
         </div>
-        <div class="edu reveal">
-          <h3>Education</h3>
-          <div class="edu-item">
-            <div class="edu-head">
-              <strong>Mahindra University – École Centrale School of Engineering</strong>
-              <span class="muted">Aug 2023 – Jun 2027</span>
-            </div>
-            <p>B.Tech, Computer Science &amp; Engineering · Hyderabad</p>
-            <p class="muted small">Coursework: OOP, Deep Neural Networks &amp; AI/ML, Software Engineering, Computer Networks, Optimization Techniques</p>
-          </div>
-          <div class="edu-item">
-            <div class="edu-head">
-              <strong>Narayana Junior College</strong>
-              <span class="muted">2021 – 2023</span>
-            </div>
-            <p>Intermediate (MPC) · Hyderabad</p>
-          </div>
-          <div class="edu-item">
-            <div class="edu-head">
-              <strong>Institute of Risk Management (UK)</strong>
-              <span class="muted">Aug 2025 – Dec 2025</span>
-            </div>
-            <p>Level 1 Qualified, Enterprise Risk Management</p>
-          </div>
-        </div>
+        <aside class="glance reveal" aria-label="At a glance">
+          <h3>At a glance</h3>
+          <dl>
+            <div><dt>Focus</dt><dd>Agentic AI · Automation · Explainable ML · Data engineering</dd></div>
+            <div><dt>Education</dt><dd>B.Tech CSE, Mahindra University (2023 – 2027)</dd></div>
+            <div><dt>Leadership</dt><dd>Chair, IEEE Student Branch &amp; Computer Society Chapter</dd></div>
+            <div><dt>Looking for</dt><dd>Internships and graduate roles in AI/ML, automation and platform engineering; research collaborations</dd></div>
+            <div><dt>Languages</dt><dd>English, Telugu, Hindi, French (elem.), Japanese (elem.)</dd></div>
+          </dl>
+        </aside>
       </div>
     </section>
 
     <!-- EXPERIENCE -->
     <section id="experience" class="section container">
-      <h2 class="section-title reveal"><span>02.</span> Experience</h2>
-      <div class="timeline">
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="card">
-            <div class="card-head">
-              <div>
-                <h3>AI Research Intern</h3>
-                <p class="org">IEEE EMBS Pune Chapter · Pune (Hybrid)</p>
-              </div>
-              <span class="date">Jun 2026 – Jul 2026</span>
-            </div>
-            <ul>
-              <li>Built an explainable AI pipeline for multi-channel clinical time-series data, integrating SHAP for transparent model outputs.</li>
-              <li>Independently owned preprocessing, training, evaluation, and interpretation in Python.</li>
-              <li>Received the <strong>Best Project Award (AI/ML Domain)</strong> in the IEEE EMBS Pune Chapter National Internship Program.</li>
-            </ul>
-            <div class="tags"><span>Python</span><span>SHAP</span><span>Time-series</span><span>Explainable AI</span></div>
-          </div>
-        </article>
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="card">
-            <div class="card-head">
-              <div>
-                <h3>Switching &amp; Networking Intern</h3>
-                <p class="org">Cisco Networking Academy · Hyderabad</p>
-              </div>
-              <span class="date">Jun 2026 – Jul 2026</span>
-            </div>
-            <ul>
-              <li>Six-week hands-on internship in the fundamentals of switching and routing: IP addressing, subnetting, routing protocols, and data communication.</li>
-              <li>Configured, analyzed, and troubleshot network scenarios in simulation tools, following industry best practices for network architecture.</li>
-            </ul>
-            <div class="tags"><span>Networking</span><span>Routing &amp; switching</span><span>Subnetting</span></div>
-          </div>
-        </article>
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="card">
-            <div class="card-head">
-              <div>
-                <h3>Software Developer Intern</h3>
-                <p class="org">The Art of Living International Centre · Bengaluru (On-site)</p>
-              </div>
-              <span class="date">Jul 2025 – Aug 2025</span>
-            </div>
-            <ul>
-              <li>Designed and deployed a production Employee Lifecycle Management System in Python, automating onboarding and record-management workflows across distributed teams in India.</li>
-              <li>Engineered a SQL-backed web platform for employee-data ingestion, validation, and querying; turned ambiguous requirements into technical specs and delivered within two months.</li>
-            </ul>
-            <div class="tags"><span>Python</span><span>SQL</span><span>Workflow automation</span><span>Web platform</span></div>
-          </div>
-        </article>
-      </div>
+      <header class="section-head reveal">
+        <p class="kicker">Experience</p>
+        <h2>Where I've delivered</h2>
+      </header>
 
-      <h3 class="sub-title reveal">Leadership</h3>
-      <div class="grid-2">
-        <article class="card reveal">
-          <div class="card-head">
-            <div>
-              <h3>Chair, IEEE Student Branch &amp; IEEE Computer Society Chapter</h3>
-              <p class="org">Mahindra University</p>
-            </div>
-            <span class="date">2025 – Present</span>
+      <ol class="timeline">
+        <li class="tl reveal">
+          <div class="tl-when">Jun – Jul 2026</div>
+          <div class="tl-body">
+            <h3>AI Research Intern</h3>
+            <p class="tl-org">IEEE EMBS Pune Chapter · Pune (Hybrid)</p>
+            <ul>
+              <li>Built an explainable deep-learning framework for epileptic seizure prediction on multi-channel EEG (CHB-MIT).</li>
+              <li>Designed a hybrid EEGNet–Transformer to capture spatial and temporal patterns; integrated SHAP for channel-wise interpretability.</li>
+              <li>Owned the full pipeline end to end: preprocessing, training, evaluation and interpretation.</li>
+            </ul>
+            <p class="award">🏆 Best Project Award, AI/ML Domain, National Internship Program</p>
+            <div class="tags"><span>PyTorch</span><span>SHAP</span><span>EEG</span><span>Transformers</span></div>
           </div>
-          <p>Lead a 200+ member technical organization; coordinate governance, faculty and industry engagement, execution tracking, and large-scale technical events.</p>
-          <p class="muted small">Grew from Community Outreach Coordinator (May 2025) to Vice Chair (Aug 2025) to Chair (2026).</p>
-        </article>
-        <article class="card reveal">
-          <div class="card-head">
-            <div>
-              <h3>President, Qubit MU (Quantum Computing Club)</h3>
-              <p class="org">Mahindra University</p>
-            </div>
-            <span class="date">Jul 2025 – Jun 2026</span>
+        </li>
+        <li class="tl reveal">
+          <div class="tl-when">Jun – Jul 2026</div>
+          <div class="tl-body">
+            <h3>Switching &amp; Networking Intern</h3>
+            <p class="tl-org">Cisco Networking Academy · Hyderabad</p>
+            <ul>
+              <li>Six-week hands-on program in switching and routing: IP addressing, subnetting, routing protocols and data communication.</li>
+              <li>Configured, analysed and troubleshot network scenarios in simulation tools using industry best practices.</li>
+            </ul>
+            <div class="tags"><span>Routing &amp; switching</span><span>Subnetting</span><span>Network design</span></div>
           </div>
-          <p>Lead club strategy, workshops, member onboarding, and industry collaborations connecting students with research and mentorship opportunities.</p>
-        </article>
-      </div>
+        </li>
+        <li class="tl reveal">
+          <div class="tl-when">Jul – Aug 2025</div>
+          <div class="tl-body">
+            <h3>Software Developer Intern</h3>
+            <p class="tl-org">The Art of Living International Centre · Bengaluru (On-site)</p>
+            <ul>
+              <li>Designed and deployed a production <strong>Employee Lifecycle Management System</strong> in Python, automating onboarding and records workflows across distributed teams in India.</li>
+              <li>Engineered a scalable SQL-backed platform for employee-data ingestion, validation and querying at national scale.</li>
+              <li>Turned ambiguous requirements into versioned technical specs and shipped working software in two months through iterative code reviews.</li>
+            </ul>
+            <div class="tags"><span>Python</span><span>SQL</span><span>Workflow automation</span><span>Web services</span></div>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects" class="section container">
-      <h2 class="section-title reveal"><span>03.</span> Featured projects</h2>
-      <div class="grid-3">
-        <article class="card project featured reveal">
-          <div class="project-top">
-            <span class="pill pill-hot">Round 3 finalist</span>
-            <a href="https://github.com/tejasnat/LAM-FiniteElementGang" target="_blank" rel="noopener" aria-label="Repository">↗</a>
+      <header class="section-head reveal">
+        <p class="kicker">Selected work</p>
+        <h2>Projects, as case studies</h2>
+        <p class="section-sub">Each one covers the problem, what I built, and the measurable result.</p>
+      </header>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="ai">AI / ML</button>
+        <button class="chip" data-filter="eng">Engineering &amp; automation</button>
+        <button class="chip" data-filter="research">Research</button>
+      </div>
+
+      <div class="projects">
+        <article class="project featured reveal" data-cat="eng">
+          <div class="project-head">
+            <span class="badge badge-accent">Round 3 finalist</span>
+            <span class="muted mono">2026 · Team project</span>
           </div>
-          <h3>Lam Research Challenge 3.0: Automated Hydraulic Control System</h3>
-          <p>
-            Team <em>Finite Element Gang</em> (LRC-26-0388). Built an ESP32-controlled process-fluid rig with closed-loop
-            circulation, calibrated flow measurement, automatic sump-surge protection, and an automated
-            flush-and-shutdown sequence driven by a master state machine. Advanced to Round 3.
-          </p>
-          <div class="tags"><span>ESP32</span><span>C++</span><span>State machines</span><span>Sensor calibration</span></div>
-          <a class="link" href="https://github.com/tejasnat/LAM-FiniteElementGang" target="_blank" rel="noopener">View repository →</a>
+          <h3>Lam Research Challenge 3.0: Automated Process-Fluid Control Rig</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Design, build and automate a hydraulic process system for the Stage 2 practical engineering challenge.</dd></div>
+            <div><dt>Built</dt><dd>An ESP32 master state machine running closed-loop circulation, calibrated FT-01 flow measurement, automatic sump-surge protection, and an automated flush-and-shutdown sequence using all three pumps.</dd></div>
+            <div><dt>Result</dt><dd>Team <em>Finite Element Gang</em> (LRC-26-0388) was <strong>selected for Round 3</strong>.</dd></div>
+          </dl>
+          <div class="tags"><span>ESP32</span><span>C++</span><span>State machines</span><span>Sensor calibration</span><span>P&amp;ID</span></div>
+          <div class="project-links">
+            <a href="https://github.com/tejasnat/LAM-FiniteElementGang" target="_blank" rel="noopener">Repository →</a>
+          </div>
         </article>
-        <article class="card project reveal">
-          <div class="project-top">
-            <span class="date">Jan 2026 – Present</span>
+
+        <article class="project reveal" data-cat="ai">
+          <div class="project-head">
+            <span class="badge">Agentic AI</span>
+            <span class="muted mono">Jan 2026 – Present</span>
           </div>
           <h3>Multi-Agent RAG Research Automation Pipeline</h3>
-          <p>
-            A 7-agent LLM/RAG pipeline over arXiv corpora that cuts manual literature-review time by about 70%,
-            with source validation, structured reporting, and auditable execution logging.
-          </p>
-          <div class="tags"><span>Python</span><span>LangChain</span><span>FAISS</span><span>Agentic AI</span></div>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Literature reviews over arXiv are slow, manual and hard to audit.</dd></div>
+            <div><dt>Built</dt><dd>A 7-agent LLM/RAG pipeline with FAISS retrieval, source validation, structured reporting and auditable execution logs.</dd></div>
+            <div><dt>Result</dt><dd>Cut manual literature-review time by <strong>about 70%</strong>.</dd></div>
+          </dl>
+          <div class="tags"><span>Python</span><span>LangChain</span><span>FAISS</span><span>RAG</span></div>
         </article>
-        <article class="card project reveal">
-          <div class="project-top">
-            <span class="date">Jan 2026 – Present</span>
+
+        <article class="project reveal" data-cat="ai eng">
+          <div class="project-head">
+            <span class="badge">Real-time ML</span>
+            <span class="muted mono">Jan 2026 – Present</span>
           </div>
           <h3>Real-Time Anomaly Detection &amp; KPI Analytics Dashboard</h3>
-          <p>
-            A GNN + LSTM anomaly-detection system with a real-time FastAPI + Kafka monitoring dashboard.
-            Risk scoring reduced the estimated false-positive alert load by 40%.
-          </p>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Monitoring teams drown in noisy alerts from streaming KPIs.</dd></div>
+            <div><dt>Built</dt><dd>A GNN + LSTM detector behind a FastAPI + Kafka streaming dashboard, with a custom risk-scoring layer.</dd></div>
+            <div><dt>Result</dt><dd>Reduced estimated false-positive alert load by <strong>40%</strong>.</dd></div>
+          </dl>
           <div class="tags"><span>FastAPI</span><span>Kafka</span><span>PyTorch</span><span>GNN</span><span>LSTM</span></div>
         </article>
-        <article class="card project reveal">
-          <div class="project-top">
-            <span class="date">2026</span>
-          </div>
-          <h3>Explainable AI for Clinical Time-Series</h3>
-          <p>
-            SHAP-based interpretability pipeline for multi-channel clinical signals, built during the
-            IEEE EMBS Pune internship. Won the Best Project Award in the AI/ML domain.
-          </p>
-          <div class="tags"><span>Python</span><span>SHAP</span><span>Healthcare AI</span></div>
-        </article>
-        <article class="card project reveal">
-          <div class="project-top">
-            <span class="date">2025</span>
+
+        <article class="project reveal" data-cat="eng">
+          <div class="project-head">
+            <span class="badge">Production</span>
+            <span class="muted mono">2025</span>
           </div>
           <h3>Employee Lifecycle Management System</h3>
-          <p>
-            A production system at The Art of Living International Centre that automates onboarding and records
-            management, backed by a SQL platform for data ingestion, validation, and querying.
-          </p>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Onboarding and employee records were handled manually across distributed teams.</dd></div>
+            <div><dt>Built</dt><dd>A Python system with SQL persistence for ingestion, validation and querying, plus automation scripts and web services.</dd></div>
+            <div><dt>Result</dt><dd>Deployed to production at The Art of Living International Centre and <strong>delivered in two months</strong>.</dd></div>
+          </dl>
           <div class="tags"><span>Python</span><span>SQL</span><span>Automation</span></div>
         </article>
-        <article class="card project reveal">
-          <div class="project-top">
-            <span class="date">Research</span>
+
+        <article class="project reveal" data-cat="ai research">
+          <div class="project-head">
+            <span class="badge">Award-winning</span>
+            <span class="muted mono">2026</span>
           </div>
-          <h3>NanoDrugOnto Knowledge Graph Pipeline</h3>
-          <p>
-            Ontology-constrained LLM pipeline that extracts drug, disease, target, nanomaterial, and outcome triples
-            from nanomedicine papers into a SPARQL-queryable RDF/OWL knowledge graph.
-          </p>
+          <h3>Explainable Seizure Prediction from Multi-Channel EEG</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Clinical AI is hard to trust when its predictions can't be explained.</dd></div>
+            <div><dt>Built</dt><dd>A hybrid EEGNet–Transformer pipeline with SHAP channel attributions on CHB-MIT.</dd></div>
+            <div><dt>Result</dt><dd><strong>Best Project Award</strong> (AI/ML), IEEE EMBS Pune; led to an IEEE-accepted paper.</dd></div>
+          </dl>
+          <div class="tags"><span>PyTorch</span><span>SHAP</span><span>Healthcare AI</span></div>
+        </article>
+
+        <article class="project reveal" data-cat="ai research">
+          <div class="project-head">
+            <span class="badge">Knowledge graphs</span>
+            <span class="muted mono">Research</span>
+          </div>
+          <h3>NanoDrugOnto: Ontology-Constrained LLM Extraction</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>LLMs hallucinate triples that corrupt biomedical knowledge graphs.</dd></div>
+            <div><dt>Built</dt><dd>NER → structured LLM triple generation → three-layer ontology filtering → RDF/OWL graph, over ~80 nanomedicine papers.</dd></div>
+            <div><dt>Result</dt><dd>Precision-first triples that can be queried directly with SPARQL, evaluated against 200 expert-annotated triples.</dd></div>
+          </dl>
           <div class="tags"><span>LLMs</span><span>NER</span><span>RDF/OWL</span><span>SPARQL</span></div>
         </article>
       </div>
     </section>
 
-    <!-- PUBLICATIONS -->
-    <section id="publications" class="section container">
-      <h2 class="section-title reveal"><span>04.</span> Publications</h2>
+    <!-- RESEARCH -->
+    <section id="research" class="section container">
+      <header class="section-head reveal">
+        <p class="kicker">Research &amp; publications</p>
+        <h2>Trustworthy AI, measured honestly</h2>
+        <p class="section-sub">My research asks a practical question: when does an AI result deserve to be believed?</p>
+      </header>
+
       <div class="pubs">
-        <article class="card pub reveal">
-          <div class="pub-badges">
-            <span class="pill pill-ok">Accepted · IEEE Conference</span>
-            <span class="pill">To appear</span>
+        <article class="pub reveal">
+          <div class="pub-side">
+            <span class="badge badge-ok">Accepted</span>
+            <span class="mono muted">IEEE Conference</span>
           </div>
-          <h3>Interpretable Failure Analysis for Understanding Patient-Wise CHB-MIT for Seizure Prediction</h3>
-          <p class="authors"><strong>Boppidi Anish Reddy</strong>, Avanika Kademgari, Trupti Kudale, Reena Pagare</p>
-          <p>
-            A repository-backed study of seizure prediction from scalp EEG on a frozen CHB-MIT subset
-            (10 patients, 50 seizures, 734,796 four-second windows). Evaluates EEGNet, attention, and
-            EEGNet–Transformer models under a strict patient-wise split, audits labels for leakage and contamination,
-            and runs a preictal-horizon ablation (10, 7.5, 5, 3 min). It shows that 47% of "preictal" windows sit more than
-            five minutes before onset, explaining why window-level results stay near prevalence: a bounded,
-            reproducible methodological finding rather than an inflated benchmark claim.
-          </p>
-          <div class="tags"><span>Scalp EEG</span><span>EEGNet</span><span>PR-AUC</span><span>Label audit</span><span>PyTorch</span></div>
+          <div class="pub-main">
+            <h3>Interpretable Failure Analysis for Understanding Patient-Wise CHB-MIT for Seizure Prediction</h3>
+            <p class="authors"><strong>B. A. Reddy</strong>, A. Kademgari, T. Kudale, R. Pagare</p>
+            <p class="venue">Accepted to an IEEE conference · to appear in IEEE Xplore</p>
+            <ul class="pub-points">
+              <li>A reproducible audit of 10 patients, 50 seizures and 734,796 EEG windows under a strict patient-wise split.</li>
+              <li>Benchmarks EEGNet, attention and EEGNet–Transformer models, emphasising PR-AUC over optimistic accuracy.</li>
+              <li>Finds that 47.26% of "preictal" windows sit more than 5 minutes before onset, and shows through a horizon ablation (10 → 3 min) why window-level results stay near prevalence.</li>
+            </ul>
+            <details class="abstract">
+              <summary>Abstract</summary>
+              <p>
+                Seizure prediction from scalp EEG is sensitive to patient leakage, rare positive labels, overlapping windows
+                and broad preictal definitions. This repository-backed study of a frozen CHB-MIT subset evaluates compact
+                convolutional, attention-based and hybrid models under a patient-wise split, audits labels for contamination,
+                and tests shorter preictal horizons. The result is a bounded methodological finding: it separates mechanical
+                label consistency from physiological uncertainty, rather than making a clinical or benchmark claim.
+              </p>
+            </details>
+            <div class="pub-actions">
+              <button class="btn-link copy" data-copy="bib-chbmit">Copy BibTeX</button>
+              <span class="muted small">Keywords: seizure prediction, scalp EEG, CHB-MIT, PR-AUC, label audit</span>
+            </div>
+            <pre id="bib-chbmit" hidden>@inproceedings{reddy2026interpretable,
+  title     = {Interpretable Failure Analysis for Understanding Patient-Wise {CHB-MIT} for Seizure Prediction},
+  author    = {Reddy, Boppidi Anish and Kademgari, Avanika and Kudale, Trupti and Pagare, Reena},
+  booktitle = {IEEE Conference Proceedings},
+  year      = {2026},
+  note      = {Accepted, to appear}
+}</pre>
+          </div>
         </article>
-        <article class="card pub reveal">
-          <div class="pub-badges">
-            <span class="pill">Manuscript · IEEE format</span>
+
+        <article class="pub reveal">
+          <div class="pub-side">
+            <span class="badge">Manuscript</span>
+            <span class="mono muted">IEEE format</span>
           </div>
-          <h3>NanoDrugOnto: Ontology-Constrained LLM-Based Biomedical Triple Extraction for Reliable Knowledge Graph Construction</h3>
-          <p class="authors"><strong>Boppidi Anish Reddy</strong></p>
-          <p>
-            An end-to-end pipeline that couples domain-adapted NER, structured LLM triple generation, three-layer
-            ontology constraint filtering, and RDF/OWL graph construction over ~80 nanomedicine articles. Positions
-            the LLM as a candidate generator rather than an authority, so hallucinated or schema-violating triples are
-            filtered out before they can corrupt downstream reasoning. Evaluated with semantic-similarity matching
-            against 200 expert-annotated triples, with a precision-first design and a roadmap for recall.
-          </p>
-          <div class="tags"><span>Biomedical NLP</span><span>Knowledge graphs</span><span>LLMs</span><span>Ontologies</span></div>
+          <div class="pub-main">
+            <h3>NanoDrugOnto: Ontology-Constrained LLM-Based Biomedical Triple Extraction for Reliable Knowledge Graph Construction</h3>
+            <p class="authors"><strong>B. A. Reddy</strong></p>
+            <p class="venue">Manuscript</p>
+            <ul class="pub-points">
+              <li>Positions the LLM as a <em>candidate generator</em>, not an authority, behind three layers of OWL-grounded constraint filtering.</li>
+              <li>Covers five entity classes (Drug, Disease, Target, Nanomaterial, Outcome) with a controlled predicate vocabulary.</li>
+              <li>Uses semantic-similarity evaluation against a 200-triple gold set, with root-cause analysis and a roadmap for improving recall.</li>
+            </ul>
+            <details class="abstract">
+              <summary>Abstract</summary>
+              <p>
+                Unconstrained relation-extraction systems tend to generate schema-inconsistent or biologically implausible
+                triples that corrupt downstream reasoning. NanoDrugOnto couples domain-adapted NER, structured LLM triple
+                generation, three-layer ontology constraint filtering and RDF/OWL graph construction over a nanomedicine
+                corpus. It deliberately prioritises structural and semantic validity over extraction volume, so its triples
+                can be used directly in SPARQL-queryable OWL reasoning environments.
+              </p>
+            </details>
+          </div>
         </article>
       </div>
     </section>
 
-    <!-- ACHIEVEMENTS -->
+    <!-- IEEE -->
+    <section id="ieee" class="section container">
+      <header class="section-head reveal">
+        <p class="kicker">IEEE &amp; leadership</p>
+        <h2>Building the community I learn from</h2>
+      </header>
+
+      <div class="ieee-grid">
+        <div class="ieee-path reveal">
+          <h3>My IEEE journey</h3>
+          <ol class="steps">
+            <li><span class="mono">May 2025</span><strong>Community Outreach Coordinator</strong><span>IEEE Student Branch, Mahindra University</span></li>
+            <li><span class="mono">Aug 2025</span><strong>Vice Chair</strong><span>IEEE Student Branch, Mahindra University</span></li>
+            <li><span class="mono">2026</span><strong>Chair</strong><span>IEEE Student Branch &amp; IEEE Computer Society Chapter</span></li>
+            <li><span class="mono">Jun 2026</span><strong>AI Research Intern · Best Project Award</strong><span>IEEE EMBS Pune Chapter</span></li>
+            <li><span class="mono">2026</span><strong>First IEEE conference paper accepted</strong><span>Patient-wise EEG seizure-prediction study</span></li>
+          </ol>
+        </div>
+        <div class="lead-cards">
+          <article class="card reveal">
+            <h3>Chair, IEEE Student Branch &amp; Computer Society Chapter</h3>
+            <p class="muted mono small">Mahindra University · 2025 – Present</p>
+            <p>Lead a 200+ member technical organisation: governance, faculty and industry engagement, execution tracking, and large-scale technical events across teams.</p>
+          </article>
+          <article class="card reveal">
+            <h3>President, Qubit MU (Quantum Computing Club)</h3>
+            <p class="muted mono small">Mahindra University · Jul 2025 – Jun 2026</p>
+            <p>Led club strategy, workshops, lectures and member onboarding, and built industry collaborations that connected students with quantum-computing research and mentorship.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS -->
     <section id="achievements" class="section container">
-      <h2 class="section-title reveal"><span>05.</span> Achievements &amp; certifications</h2>
-      <div class="grid-3">
-        <div class="card ach reveal">
-          <div class="ach-icon">🚀</div>
-          <h3>Round 3, Lam Research Challenge 3.0</h3>
-          <p>Selected for Round 3 with team Finite Element Gang after the Stage 2 practical engineering challenge.</p>
-          <a class="link" href="https://github.com/tejasnat/LAM-FiniteElementGang" target="_blank" rel="noopener">Project repo →</a>
-        </div>
-        <div class="card ach reveal">
-          <div class="ach-icon">🏆</div>
-          <h3>Best Project Award, AI/ML Domain</h3>
-          <p>IEEE EMBS Pune Chapter National Internship Program, 2026.</p>
-        </div>
-        <div class="card ach reveal">
-          <div class="ach-icon">📄</div>
-          <h3>IEEE Conference Paper Accepted</h3>
-          <p>Patient-wise interpretable failure analysis for EEG seizure prediction, to be published.</p>
-        </div>
-        <div class="card ach reveal">
-          <div class="ach-icon">💡</div>
-          <h3>Smart India Hackathon</h3>
-          <p>Qualified for Round 2.</p>
-        </div>
-        <div class="card ach reveal">
-          <div class="ach-icon">🎓</div>
-          <h3>Certifications</h3>
-          <ul class="plain">
-            <li>IRM Global Level 1: Enterprise Risk Management (UK)</li>
-            <li>Career Essentials in Generative AI (Microsoft &amp; LinkedIn, 2026)</li>
-            <li>Power BI Masterclass</li>
-            <li>MATLAB Onramp</li>
-            <li>Problem Solving (Basic) Certificate</li>
-          </ul>
-        </div>
-        <div class="card ach reveal">
-          <div class="ach-icon">🧭</div>
-          <h3>Student Leadership</h3>
-          <p>Chair of the IEEE Student Branch &amp; Computer Society Chapter, and President of Qubit MU.</p>
-        </div>
+      <header class="section-head reveal">
+        <p class="kicker">Recognition</p>
+        <h2>Awards &amp; certifications</h2>
+      </header>
+      <div class="awards">
+        <article class="award-card reveal">
+          <span class="award-icon">🚀</span>
+          <div><h3>Round 3: Lam Research Challenge 3.0</h3><p>Selected with team Finite Element Gang after the Stage 2 practical engineering challenge.</p></div>
+        </article>
+        <article class="award-card reveal">
+          <span class="award-icon">🏆</span>
+          <div><h3>Best Project Award: AI/ML Domain</h3><p>IEEE EMBS Pune Chapter National Internship Program, 2026.</p></div>
+        </article>
+        <article class="award-card reveal">
+          <span class="award-icon">📄</span>
+          <div><h3>IEEE Conference Paper Accepted</h3><p>Interpretable failure analysis for patient-wise EEG seizure prediction.</p></div>
+        </article>
+        <article class="award-card reveal">
+          <span class="award-icon">💡</span>
+          <div><h3>Smart India Hackathon</h3><p>Qualified for Round 2.</p></div>
+        </article>
+      </div>
+      <div class="certs reveal">
+        <h3>Certifications</h3>
+        <ul>
+          <li><strong>IRM Global Level 1</strong>: Enterprise Risk Management, Institute of Risk Management (UK), 2025</li>
+          <li><strong>Career Essentials in Generative AI</strong>: Microsoft &amp; LinkedIn, 2026</li>
+          <li><strong>Power BI Masterclass</strong></li>
+          <li><strong>MATLAB Onramp</strong>: MathWorks</li>
+          <li><strong>Problem Solving (Basic)</strong></li>
+        </ul>
       </div>
     </section>
 
     <!-- SKILLS -->
     <section id="skills" class="section container">
-      <h2 class="section-title reveal"><span>06.</span> Skills</h2>
-      <div class="skills-grid">
-        <div class="card skill reveal">
-          <h3>Languages</h3>
-          <div class="tags"><span>Python</span><span>Java</span><span>C</span><span>C++</span><span>JavaScript</span><span>SQL</span></div>
-        </div>
-        <div class="card skill reveal">
-          <h3>AI, GenAI &amp; Agentic AI</h3>
-          <div class="tags"><span>PyTorch</span><span>Hugging Face Transformers</span><span>LangChain</span><span>RAG</span><span>Agentic AI</span><span>SHAP</span></div>
-        </div>
-        <div class="card skill reveal">
-          <h3>Backend &amp; Data Engineering</h3>
-          <div class="tags"><span>FastAPI</span><span>Node.js</span><span>Express.js</span><span>React</span><span>Kafka</span><span>MongoDB</span><span>Data pipelines</span><span>Docker</span></div>
-        </div>
-        <div class="card skill reveal">
-          <h3>Automation &amp; Platform</h3>
-          <div class="tags"><span>Workflow automation</span><span>REST APIs</span><span>API integration</span><span>CI/CD</span><span>DevOps</span></div>
-        </div>
-        <div class="card skill reveal">
-          <h3>Monitoring &amp; Governance</h3>
-          <div class="tags"><span>Observability</span><span>Anomaly detection</span><span>Alerting</span><span>ITGC/ITAC</span><span>ISO 31000</span></div>
-        </div>
-        <div class="card skill reveal">
-          <h3>Cloud &amp; Tools</h3>
-          <div class="tags"><span>AWS</span><span>Azure</span><span>Power BI</span><span>MATLAB</span><span>Git/GitHub</span><span>Agile/Scrum</span></div>
-        </div>
-        <div class="card skill reveal">
-          <h3>Leadership</h3>
-          <div class="tags"><span>Project management</span><span>Cross-functional team leadership</span><span>Technical communication</span></div>
-        </div>
-        <div class="card skill reveal">
-          <h3>Spoken languages</h3>
-          <div class="tags"><span>English (professional)</span><span>Telugu (native)</span><span>Hindi</span><span>French (elementary)</span><span>Japanese (elementary)</span></div>
-        </div>
+      <header class="section-head reveal">
+        <p class="kicker">Toolkit</p>
+        <h2>Skills</h2>
+      </header>
+      <div class="skills">
+        <div class="skill reveal"><h3>AI, GenAI &amp; Agentic AI</h3><p>PyTorch · Hugging Face Transformers · LangChain · RAG · FAISS · Multi-agent systems · SHAP / XAI · GNN · LSTM</p></div>
+        <div class="skill reveal"><h3>Automation &amp; Platform Engineering</h3><p>Workflow automation · Automation frameworks · REST APIs · API integration · CI/CD · DevOps · Deployment automation</p></div>
+        <div class="skill reveal"><h3>Backend &amp; Data Engineering</h3><p>FastAPI · Node.js · Express.js · Kafka · MongoDB · SQL · Data pipelines · Data validation · Docker</p></div>
+        <div class="skill reveal"><h3>Monitoring, Risk &amp; Governance</h3><p>Observability · Anomaly detection · Alerting · ITGC / ITAC · ISO 31000 · Enterprise risk management</p></div>
+        <div class="skill reveal"><h3>Languages</h3><p>Python · Java · C · C++ · JavaScript (React, Node.js) · SQL</p></div>
+        <div class="skill reveal"><h3>Cloud, Tools &amp; Ways of Working</h3><p>AWS &amp; Azure (fundamentals) · Power BI · MATLAB · Git / GitHub · Agile / Scrum · Networking (Cisco)</p></div>
+        <div class="skill reveal wide"><h3>Professional</h3><p>Project management · Cross-functional team leadership · Technical communication · Stakeholder engagement · Event execution</p></div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="section container contact reveal">
-      <h2 class="section-title center"><span>07.</span> Let's connect</h2>
-      <p class="lead center">
-        I'm open to internships, research collaborations, and roles in AI/ML and data engineering.
-        The fastest way to reach me is email.
-      </p>
-      <div class="contact-cards">
-        <a class="card contact-card" href="mailto:anishreddyboppidi@gmail.com">
-          <span class="muted small">Email</span>
-          <strong>anishreddyboppidi@gmail.com</strong>
-        </a>
-        <a class="card contact-card" href="https://www.linkedin.com/in/anish-reddy-boppidi-55b04827b/" target="_blank" rel="noopener">
-          <span class="muted small">LinkedIn</span>
-          <strong>in/anish-reddy-boppidi</strong>
-        </a>
-        <a class="card contact-card" href="https://github.com/Anishreddy-gith" target="_blank" rel="noopener">
-          <span class="muted small">GitHub</span>
-          <strong>Anishreddy-gith</strong>
-        </a>
+    <section id="contact" class="section container">
+      <div class="contact-box reveal">
+        <div>
+          <p class="kicker">Contact</p>
+          <h2>Let's build something reliable together.</h2>
+          <p class="muted">
+            I'm open to internships, graduate roles and research collaborations in AI/ML, automation and platform
+            engineering.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <div class="email-row">
+            <a href="mailto:anishreddyboppidi@gmail.com" class="btn">anishreddyboppidi@gmail.com</a>
+            <button class="icon-btn copy" data-copy-text="anishreddyboppidi@gmail.com" aria-label="Copy email address" title="Copy email">
+              <svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+            </button>
+          </div>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/anish-reddy-boppidi-55b04827b/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/Anishreddy-gith" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="assets/Boppidi_Anish_Reddy_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
+          </div>
+        </div>
       </div>
-      <div class="center"><a href="mailto:anishreddyboppidi@gmail.com" class="btn">Say hello</a></div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Boppidi Anish Reddy · Hyderabad, India</p>
-      <a href="#top" class="muted">Back to top ↑</a>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Boppidi Anish Reddy. Built with HTML, CSS and JavaScript.</p>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
 
+  <div class="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
