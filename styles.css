@@ -365,3 +365,8 @@ svg.fill { fill: currentColor; stroke: none; }
 .now-strip p { margin: 0 !important; font-size: .93rem; color: var(--text-2); }
 .glance-photo { background: linear-gradient(180deg, var(--bg-alt), var(--surface)); }
 @media (max-width: 560px) { .bring { grid-template-columns: 1fr; } .now-strip { flex-direction: column; align-items: flex-start; } }
+
+/* Photo polish */
+.portrait { aspect-ratio: 712 / 700; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.portrait img { object-position: center 15%; }
+.glance-photo { height: 250px; object-position: center 35%; }
