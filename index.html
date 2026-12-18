@@ -49,6 +49,8 @@
       var t = localStorage.getItem("theme");
       if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.classList.add("js");
+      setTimeout(function () { document.querySelectorAll(".reveal").forEach(function (e) { e.classList.add("visible"); }); }, 4000);
     })();
   </script>
 </head>
@@ -277,6 +279,7 @@
         <button class="chip active" data-filter="all">All</button>
         <button class="chip" data-filter="ai">AI / ML</button>
         <button class="chip" data-filter="eng">Engineering &amp; automation</button>
+        <button class="chip" data-filter="security">Cybersecurity</button>
         <button class="chip" data-filter="research">Research</button>
       </div>
 
@@ -326,6 +329,92 @@
           <div class="tags"><span>FastAPI</span><span>Kafka</span><span>PyTorch</span><span>GNN</span><span>LSTM</span></div>
         </article>
 
+        <article class="project reveal" data-cat="ai eng security">
+          <div class="project-head">
+            <span class="badge">Cybersecurity · XAI</span>
+            <span class="muted mono">2026</span>
+          </div>
+          <h3>AI-Powered Insider Threat Detection System (ITDS)</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Insider threats hide inside normal employee activity, and black-box alerts are hard for analysts to act on.</dd></div>
+            <div><dt>Built</dt><dd>A microservices platform with a FastAPI gateway (JWT, RBAC, audit logging) and a Kafka event backbone. A Bi-LSTM autoencoder and a GraphSAGE GNN feed an ensemble risk scorer, and SHAP explains every alert.</dd></div>
+            <div><dt>Result</dt><dd>Explainable, risk-scored alerts in a SOC dashboard, with differential privacy and federated learning (Flower) so raw data never leaves an organisation.</dd></div>
+          </dl>
+          <div class="tags"><span>PyTorch</span><span>GraphSAGE</span><span>Kafka</span><span>FastAPI</span><span>React</span><span>Docker / K8s</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Anishreddy-gith/Insider-threat-detector-system" target="_blank" rel="noopener">Repository →</a>
+            <a href="https://github.com/Anishreddy-gith/ISRA-ITDS" target="_blank" rel="noopener">ISRA-ITDS version →</a>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="ai security">
+          <div class="project-head">
+            <span class="badge">Threat intelligence</span>
+            <span class="muted mono">2026</span>
+          </div>
+          <h3>Autonomous AI-Driven Malware Reverse Engineering Framework</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Manual reverse engineering can't keep pace with hundreds of thousands of new malware samples a day.</dd></div>
+            <div><dt>Built</dt><dd>A pipeline that combines static analysis (PE parsing, control-flow graphs) with sandboxed dynamic analysis, classifies malware families with a GNN over CFGs, and flags zero-day behaviour with unsupervised anomaly detection.</dd></div>
+            <div><dt>Result</dt><dd>Goes from a binary to a structured JSON/PDF threat report automatically, with behaviours mapped to <strong>MITRE ATT&amp;CK</strong>.</dd></div>
+          </dl>
+          <div class="tags"><span>Python</span><span>PyTorch</span><span>GNN</span><span>FastAPI</span><span>MITRE ATT&amp;CK</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Anishreddy-gith/ai-malware-re-framework" target="_blank" rel="noopener">Repository →</a>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="ai eng">
+          <div class="project-head">
+            <span class="badge">Agentic AI · Blockchain</span>
+            <span class="muted mono">2026 · Team project</span>
+          </div>
+          <h3>Supply Chain AI Risk Monitor</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Supply-chain alerts are reactive, unexplained, and logged where they can be tampered with.</dd></div>
+            <div><dt>Built</dt><dd>Isolation Forest scores every shipment event (0–100 risk), SHAP explains the top drivers, and ARIMA forecasts delays 6 hours ahead. A Gemini LLM agent makes decisions every 60 seconds and falls back to local inference when the LLM fails.</dd></div>
+            <div><dt>Result</dt><dd>Real-time dashboard over SSE streams, with every high-risk alert hashed and logged immutably on <strong>Algorand</strong> for tamper verification.</dd></div>
+          </dl>
+          <div class="tags"><span>FastAPI</span><span>React</span><span>scikit-learn</span><span>SHAP</span><span>Gemini</span><span>Algorand</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Anishreddy-gith/supplychain-ai-risk-monitor" target="_blank" rel="noopener">Repository →</a>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="eng security">
+          <div class="project-head">
+            <span class="badge">Network security</span>
+            <span class="muted mono">2026 · Phases 1–2 built</span>
+          </div>
+          <h3>SentinelMesh: Network Threat Intelligence Platform</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Graph-based detection of network threats first needs clean, unified telemetry from many sensors.</dd></div>
+            <div><dt>Built</dt><dd>Dockerised Zeek and Suricata sensors that ship logs through Vector into Redpanda (Kafka-compatible), with Python parsers, a normaliser service and a MongoDB loader.</dd></div>
+            <div><dt>Result</dt><dd>End-to-end pipeline verified on <strong>10,000+ normalised events</strong>. Next phases add a Neo4j host graph and federated GNN anomaly detection.</dd></div>
+          </dl>
+          <div class="tags"><span>Zeek</span><span>Suricata</span><span>Redpanda</span><span>MongoDB</span><span>Neo4j</span><span>Docker</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Anishreddy-gith/sentinelmesh" target="_blank" rel="noopener">Repository →</a>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="eng security">
+          <div class="project-head">
+            <span class="badge">Zero trust</span>
+            <span class="muted mono">In development · Team of 3</span>
+          </div>
+          <h3>ZeroVault Nexus: Zero-Trust Secret Orchestration</h3>
+          <dl class="case">
+            <div><dt>Problem</dt><dd>Teams still leak credentials through .env files and static tokens, and enterprise vaults are heavy or costly.</dd></div>
+            <div><dt>Built</dt><dd>A self-hostable vault design with WebAuthn/FIDO2-first authentication, envelope encryption with KMS delegation, just-in-time secret leases, OPA policies and a graph of credential lineage.</dd></div>
+            <div><dt>Result</dt><dd>A 24-week, 8-phase roadmap, including an Isolation Forest + autoencoder detector for unusual secret access.</dd></div>
+          </dl>
+          <div class="tags"><span>TypeScript</span><span>React</span><span>Python</span><span>MongoDB</span><span>WebAuthn</span><span>OPA</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Anishreddy-gith/zerovault-nexus" target="_blank" rel="noopener">Repository →</a>
+          </div>
+        </article>
+
         <article class="project reveal" data-cat="eng">
           <div class="project-head">
             <span class="badge">Production</span>
@@ -352,6 +441,7 @@
             <div><dt>Result</dt><dd><strong>Best Project Award</strong> (AI/ML), IEEE EMBS Pune; led to an IEEE-accepted paper.</dd></div>
           </dl>
           <div class="tags"><span>PyTorch</span><span>SHAP</span><span>Healthcare AI</span></div>
+          <div class="project-links"><a href="https://github.com/Anishreddy-gith/Multi-Channel-Epileptic-Seizure-Prediction" target="_blank" rel="noopener">Repository →</a></div>
         </article>
 
         <article class="project reveal" data-cat="ai research">
@@ -366,8 +456,10 @@
             <div><dt>Result</dt><dd>Precision-first triples that can be queried directly with SPARQL, evaluated against 200 expert-annotated triples.</dd></div>
           </dl>
           <div class="tags"><span>LLMs</span><span>NER</span><span>RDF/OWL</span><span>SPARQL</span></div>
+          <div class="project-links"><a href="https://github.com/Anishreddy-gith/nanodrugonto" target="_blank" rel="noopener">Repository →</a></div>
         </article>
       </div>
+      <p class="all-projects reveal"><a href="https://github.com/Anishreddy-gith?tab=repositories" target="_blank" rel="noopener" class="btn btn-outline">See all projects on GitHub →</a></p>
     </section>
 
     <!-- RESEARCH -->
@@ -405,6 +497,7 @@
             </details>
             <div class="pub-actions">
               <button class="btn-link copy" data-copy="bib-chbmit">Copy BibTeX</button>
+              <a class="btn-link" href="https://github.com/Anishreddy-gith/Multi-Channel-Epileptic-Seizure-Prediction" target="_blank" rel="noopener">Code ↗</a>
               <span class="muted small">Keywords: seizure prediction, scalp EEG, CHB-MIT, PR-AUC, label audit</span>
             </div>
             <pre id="bib-chbmit" hidden>@inproceedings{reddy2026interpretable,
@@ -425,7 +518,7 @@
           <div class="pub-main">
             <h3>NanoDrugOnto: Ontology-Constrained LLM-Based Biomedical Triple Extraction for Reliable Knowledge Graph Construction</h3>
             <p class="authors"><strong>B. A. Reddy</strong></p>
-            <p class="venue">Manuscript</p>
+            <p class="venue">Manuscript · <a class="btn-link" href="https://github.com/Anishreddy-gith/nanodrugonto" target="_blank" rel="noopener">Code ↗</a></p>
             <ul class="pub-points">
               <li>Positions the LLM as a <em>candidate generator</em>, not an authority, behind three layers of OWL-grounded constraint filtering.</li>
               <li>Covers five entity classes (Drug, Disease, Target, Nanomaterial, Outcome) with a controlled predicate vocabulary.</li>
@@ -525,7 +618,7 @@
         <div class="skill reveal"><h3>AI, GenAI &amp; Agentic AI</h3><p>PyTorch · Hugging Face Transformers · LangChain · RAG · FAISS · Multi-agent systems · SHAP / XAI · GNN · LSTM</p></div>
         <div class="skill reveal"><h3>Automation &amp; Platform Engineering</h3><p>Workflow automation · Automation frameworks · REST APIs · API integration · CI/CD · DevOps · Deployment automation</p></div>
         <div class="skill reveal"><h3>Backend &amp; Data Engineering</h3><p>FastAPI · Node.js · Express.js · Kafka · MongoDB · SQL · Data pipelines · Data validation · Docker</p></div>
-        <div class="skill reveal"><h3>Monitoring, Risk &amp; Governance</h3><p>Observability · Anomaly detection · Alerting · ITGC / ITAC · ISO 31000 · Enterprise risk management</p></div>
+        <div class="skill reveal"><h3>Cybersecurity, Risk &amp; Governance</h3><p>Threat detection · Zeek · Suricata · MITRE ATT&amp;CK · Zero trust · WebAuthn · Differential privacy · Observability · Anomaly detection · Alerting · ITGC / ITAC · ISO 31000 · Enterprise risk management</p></div>
         <div class="skill reveal"><h3>Languages</h3><p>Python · Java · C · C++ · JavaScript (React, Node.js) · SQL</p></div>
         <div class="skill reveal"><h3>Cloud, Tools &amp; Ways of Working</h3><p>AWS &amp; Azure (fundamentals) · Power BI · MATLAB · Git / GitHub · Agile / Scrum · Networking (Cisco)</p></div>
         <div class="skill reveal wide"><h3>Professional</h3><p>Project management · Cross-functional team leadership · Technical communication · Stakeholder engagement · Event execution</p></div>
